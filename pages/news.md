@@ -4,19 +4,19 @@ title: News and Announcements
 subtitle: Stay updated with our lab's latest news
 ---
 
-**Jan 2026:**
+**Jan 2026:**  
 ANRF grant
 
-**December 2025:**
+**December 2025:**  
 Abritty gave her comprehensive presentation. She presented her research proposal infornt of the research committee.
 
-**September 2025:**
+**September 2025:**  
 Dhruv joined the group as an MTech intern. He will be working on full field OCT systems and imaging. 
 
-**August 2025:**
+**August 2025:**  
 Interns completed their projects.
 
-**July 2025:**
+**July 2025:**  
 Gaurang joined the BioPhotnica group as a PhD student. He completed his MSc in Physics from Savitribai Phule Pune University. He qualified GATE physics thrice in 2023, 2024, and 2025. He has worked on optical and computational imaging, nanophysics and surface plasmons prior to joining the group. 
 
 **May 2025:**   
