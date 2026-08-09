@@ -5,19 +5,19 @@ subtitle: Stay updated with our lab's latest news
 ---
 
 **Jan 2026:**  
-ANRF grant
+An advanced research grant was approved by ANRF under the guidance of Pradipta. For details and communication, check BioPhotonics lab's website.
 
 **December 2025:**  
 Abritty gave her comprehensive presentation. She presented her research proposal infornt of the research committee.
 
 **September 2025:**  
-Dhruv joined the group as an MTech intern. He will be working on full field OCT systems and imaging. 
+Dhruv joined the group as a first year MTech intern. He will be working on full field OCT systems and imaging. 
 
 **August 2025:**  
-Interns completed their projects.
+Interns completed their projects. They presented their research work for the two-month summer internship projects. The group whishes them best on their future paths.
 
 **July 2025:**  
-Gaurang joined the BioPhotnica group as a PhD student. He completed his MSc in Physics from Savitribai Phule Pune University. He qualified GATE physics thrice in 2023, 2024, and 2025. He has worked on optical and computational imaging, nanophysics and surface plasmons prior to joining the group. 
+Gaurang joined the BioPhotonica group as a PhD student. He completed his MSc in Physics from Savitribai Phule Pune University. He qualified GATE physics thrice in 2023, 2024, and 2025. He has worked on optical and computational imaging, nanophysics and surface plasmons prior to joining the group. 
 
 **May 2025:**   
 Five talented undergraduate B.Tech students—Dhruv Singh (LD College of Engineering), Devraj Singh (IIT BHU), Oppilan Iniyan (IIT BHU), Rishab Ashwin Iyer (IIT Hyderabad), and Shravan Ramakrishnan (NIT Rourkela)—have joined the BioPhotonica Lab for their two-month summer internship projects.
