@@ -40,7 +40,16 @@ Hauz Khas, New Delhi - 110016, India
       <a href="mailto:bmz258440@cbme.iitd.ac.in">bmz258440@cbme.iitd.ac.in</a>
   </div>
 
- <!-- Member 3 -->
+  <!-- Member 3 -->
+  <div style="flex: 1 1 45%; min-width: 300px;">
+    <img src="/images/Headshot_Prodip.jpeg" width="200" style="display:block; margin-bottom:15px;" />
+      <strong>Prodip Kumar Saha Purnendu</strong><br/>
+      <strong>PhD Student (July 2026– )</strong><br/>
+      <strong>Research interests:</strong> Optical Imaging Instrumentation<br/>
+      <a href="mailto:bmz268393@cbme.iitd.ac.in">bmz268393@cbme.iitd.ac.in</a>
+  </div>
+
+ <!-- Member 4 -->
   <div style="flex: 1 1 45%; min-width: 300px;">
     <img src="/images/Headshot_Dhruv_New.jpg" width="200" style="display:block; margin-bottom:15px;" />
       <strong>Dhruv Singh</strong><br/>
