@@ -4,6 +4,9 @@ title: News and Announcements
 subtitle: Stay updated with our lab's latest news
 ---
 
+**July 2026:**  
+Prodip joined the BioPhotnica group as a PhD student. He holds a Bachelor's degree in electrical and Electronics Engineering and completed his MTech in Biomedical Engineering from IIT Bombay. His research interests include biomedical optics, computational optical imaging, signal processing, and medical instrumentation. He wants to develop non-invasive biomedical imaging technologies.
+
 **Jan 2026:**  
 ANRF grant
 
