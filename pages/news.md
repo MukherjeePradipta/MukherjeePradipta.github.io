@@ -5,13 +5,13 @@ subtitle: Stay updated with our lab's latest news
 ---
 
 **Jan 2026:**  
-An advanced research grant was approved by ANRF under the guidance of Pradipta. For details and communication, check BioPhotonics lab's website.
+An advanced research grant was approved by ANRF under the guidance of Pradipta. The project would explore the multimodal regime of advanced optical imaging. For details and communication, check BioPhotonica lab's website.
 
 **December 2025:**  
-Abritty gave her comprehensive presentation. She presented her research proposal infornt of the research committee.
+Abritty gave her comprehensive presentation on Retinal Angiography and non-invasive diagnosis of MAFLD. She presented her research proposal in front of the research committee with positive reviews and valuable feedback. 
 
 **September 2025:**  
-Dhruv joined the group as a first year MTech intern. He will be working on full field OCT systems and imaging. 
+Dhruv joined the group as a first year MTech intern. He will be working on full field OCT systems and imaging. Prior to joining the lab, DHruv completed his BTech in Biomedical Imaging and has worked as an intern in the BioPhotonica lab on designing the OCT system. 
 
 **August 2025:**  
 Interns completed their projects. They presented their research work for the two-month summer internship projects. The group whishes them best on their future paths.
